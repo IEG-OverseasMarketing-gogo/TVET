@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uganda Instructor Upgrade — Coordinator Checklist</title>
+<style>
+:root{--bg:#fafaf7;--fg:#1d2321;--mut:#667;--card:#fff;--line:#e2e4de;--ac:#1f6f5c}
+@media(prefers-color-scheme:dark){:root{--bg:#161a19;--fg:#e8ece9;--mut:#9aa5a0;--card:#1f2523;--line:#2f3835;--ac:#5fc4a8}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:16px}
+h1{font-size:22px;margin:8px 0}
+p.sub{color:var(--mut);margin:0 0 12px}
+.bar{position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:2}
+.prog{height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--ac)}
+.cnt{font-size:13px;color:var(--mut);margin-top:4px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0}
+h2{font-size:17px;margin:0 0 6px;color:var(--ac)}
+h3{font-size:14px;margin:12px 0 4px;color:var(--mut)}
+label{display:flex;gap:10px;align-items:flex-start;padding:6px 0;cursor:pointer}
+input[type=checkbox]{width:20px;height:20px;margin-top:2px;accent-color:var(--ac);flex:none}
+label.done span{text-decoration:line-through;color:var(--mut)}
+ol{padding-left:20px;margin:6px 0}
+a.btn{display:inline-block;background:var(--ac);color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600}
+button{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
+</style>
+</head>
+<body>
+<main>
+<h1>Uganda Instructor Upgrade — Coordinator Checklist</h1>
+<p class="sub">Sequence practice equipment (one panel) · 12 weeks · Thursday check-in every week</p>
+<div class="bar"><div class="prog"><i id="pb"></i></div><div class="cnt" id="ct"></div></div>
+
+<section>
+<h2>Progress tracking (Google Sheets)</h2>
+<p>Record weekly evidence, scores and notes in the tracker. Use this page for quick ticking on site.</p>
+<a class="btn" href="https://docs.google.com/spreadsheets/d/1w2C6fRJAzmcevRGLdsd5x8NVgHiSAgrGo40tBblI4E0/edit" target="_blank" rel="noopener">Open the progress tracker</a>
+</section>
+
+<section>
+<h2>1. What to share</h2>
+<label><input type="checkbox"><span><b>Week 0:</b> assignment document, site check form (Part A) and Task 0 report request only</span></label>
+<label><input type="checkbox"><span><b>Week 1 onward:</b> release one practice sheet per week</span></label>
+<label><input type="checkbox"><span><b>Before the first class:</b> hand over the instructor guide</span></label>
+<label><input type="checkbox"><span><b>Agreements:</b> weekly panel time, Thursday check-in, WhatsApp routine, safety stop signal</span></label>
+<label><input type="checkbox"><span><b>Keep internal:</b> vendor catalogue and manual originals stay with the coordinator; materials carry brand-free content only</span></label>
+</section>
+
+<section>
+<h2>2. What to check</h2>
+<h3>Week 0 (site)</h3>
+<label><input type="checkbox"><span>Voltage, phases, frequency (trainer is rated 3-phase 220 V; ELCB marked 60 Hz)</span></label>
+<label><input type="checkbox"><span>Earthing and frequency of power cuts</span></label>
+<label><input type="checkbox"><span>Coil voltages of relays, contactors and timers</span></label>
+<label><input type="checkbox"><span>Whether all six motor winding terminals can be reached</span></label>
+<label><input type="checkbox"><span>PLC CPU model and program memory</span></label>
+<label><input type="checkbox"><span>Laptop, cables, parts count</span></label>
+<h3>Every week</h3>
+<label><input type="checkbox"><span>Evidence folder (photos, video, record table)</span></label>
+<label><input type="checkbox"><span>Rubric score (pass 8/12; no zero in Safety)</span></label>
+<label><input type="checkbox"><span>Safety stops, role rotation, panel booking sheet</span></label>
+<h3>Gate, skills and risks</h3>
+<label><input type="checkbox"><span><b>Gate before Practice 4:</b> pass only after receiving the ELCB test, power check and motor wiring photo</span></label>
+<label><input type="checkbox"><span>Teach-back video, pilot class observation score, five fault cards</span></label>
+<label><input type="checkbox"><span>Risks: power mismatch, one panel only (no spare), instructor turnover, lost contact</span></label>
+</section>
+
+<section>
+<h2>3. What to present</h2>
+<h3>To the instructors</h3>
+<label><input type="checkbox"><span>Goal: able to teach it themselves within 12 weeks; six assignments; sign-off checklist</span></label>
+<label><input type="checkbox"><span>What the centre keeps: panel map, fault cards, local example practice, completion register</span></label>
+<label><input type="checkbox"><span>Support: Thursday check-in, evidence review, material fixes, explanation where they are stuck</span></label>
+<label><input type="checkbox"><span>Spread vision: other institutions and employer workshops, then simulators to grow without extra equipment</span></label>
+<h3>To the centre manager</h3>
+<label><input type="checkbox"><span>Weekly panel time</span></label>
+<label><input type="checkbox"><span>A named electrical person</span></label>
+<label><input type="checkbox"><span>Practice room access</span></label>
+<label><input type="checkbox"><span>Commitment to keep the completion register</span></label>
+</section>
+
+<section>
+<h2>4. First two weeks</h2>
+<ol>
+<li>Send the assignment document and Part A; get the centre manager's commitment on panel time and the electrical person.</li>
+<li>Receive the Task 0 report; after the power and PLC check, confirm wiring for Practice 2 onward.</li>
+<li>After Practice 1, check the evidence; if it passes, release Practices 2 and 3.</li>
+<li>At the first Thursday check-in, list where the instructors are stuck.</li>
+</ol>
+</section>
+
+<p><button id="rs">Reset ticks</button></p>
+</main>
+<script>
+(function(){
+var boxes=[].slice.call(document.querySelectorAll('input[type=checkbox]'));
+var K='ug-coord-en-v1',st={};
+try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+function up(){
+ var n=0;boxes.forEach(function(b){if(b.checked)n++;b.parentNode.classList.toggle('done',b.checked)});
+ document.getElementById('pb').style.width=(100*n/boxes.length)+'%';
+ document.getElementById('ct').textContent=n+' / '+boxes.length+' done';
+}
+boxes.forEach(function(b,i){
+ b.checked=!!st[i];
+ b.addEventListener('change',function(){st[i]=b.checked;try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}up()});
+});
+document.getElementById('rs').onclick=function(){st={};try{localStorage.removeItem(K)}catch(e){};boxes.forEach(function(b){b.checked=false});up()};
+up();
+})();
+</script>
+</body>
+</html>
